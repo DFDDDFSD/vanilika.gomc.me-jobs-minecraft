@@ -1,0 +1,215 @@
+# Формат: ПРЕДМЕТ: [деньги, опыт]. Деньги умножаются на ваш уровень, престиж и бусты.
+# break: блоки (можно "#logs" - группа блоков), kill: мобы, fish: что поймали, breed: разведение,
+# explore: новый биом (раз в жизни). MONSTER - любой монстр, которого нет в списке; DEFAULT - всё остальное.
+# Блоки, поставленные игроками, и мобы из спавнеров денег не дают. Отключить работу: enabled: false
+
+jobs:
+  miner:
+    name: "Шахтёр"
+    color: "#ffb347"
+    icon: IRON_PICKAXE
+    description: ["Руда и камень под землёй", "платят лучше всего"]
+    break:
+      STONE: [2, 1]
+      DEEPSLATE: [2, 1]
+      ANDESITE: [2, 1]
+      DIORITE: [2, 1]
+      GRANITE: [2, 1]
+      TUFF: [2, 1]
+      BLACKSTONE: [2, 1]
+      NETHERRACK: [1, 0.5]
+      COAL_ORE: [30, 6]
+      DEEPSLATE_COAL_ORE: [35, 7]
+      COPPER_ORE: [25, 5]
+      DEEPSLATE_COPPER_ORE: [30, 6]
+      IRON_ORE: [50, 10]
+      DEEPSLATE_IRON_ORE: [55, 11]
+      GOLD_ORE: [80, 14]
+      DEEPSLATE_GOLD_ORE: [90, 15]
+      NETHER_GOLD_ORE: [25, 5]
+      REDSTONE_ORE: [25, 5]
+      DEEPSLATE_REDSTONE_ORE: [30, 6]
+      LAPIS_ORE: [45, 9]
+      DEEPSLATE_LAPIS_ORE: [50, 10]
+      DIAMOND_ORE: [300, 50]
+      DEEPSLATE_DIAMOND_ORE: [350, 55]
+      EMERALD_ORE: [250, 45]
+      DEEPSLATE_EMERALD_ORE: [300, 50]
+      NETHER_QUARTZ_ORE: [30, 6]
+      GLOWSTONE: [10, 3]
+      ANCIENT_DEBRIS: [1500, 150]
+
+  woodcutter:
+    name: "Лесоруб"
+    color: "#6fbf5f"
+    icon: IRON_AXE
+    description: ["Рубите деревья:", "любые брёвна и грибные стволы"]
+    break:
+      OAK_LOG: [15, 3]
+      SPRUCE_LOG: [15, 3]
+      BIRCH_LOG: [15, 3]
+      JUNGLE_LOG: [16, 3]
+      ACACIA_LOG: [16, 3]
+      DARK_OAK_LOG: [17, 3]
+      MANGROVE_LOG: [17, 3]
+      CHERRY_LOG: [18, 3]
+      PALE_OAK_LOG: [18, 3]
+      CRIMSON_STEM: [18, 3]
+      WARPED_STEM: [18, 3]
+
+  farmer:
+    name: "Фермер"
+    color: "#ffd84d"
+    icon: GOLDEN_HOE
+    description: ["Урожай и разведение животных", "Растения считаются только спелыми"]
+    break:
+      WHEAT: [14, 3]
+      CARROTS: [14, 3]
+      POTATOES: [14, 3]
+      BEETROOTS: [14, 3]
+      NETHER_WART: [18, 4]
+      COCOA: [18, 4]
+      MELON: [18, 4]
+      PUMPKIN: [18, 4]
+      SUGAR_CANE: [6, 1.5]
+      CACTUS: [8, 2]
+      BAMBOO: [2, 0.5]
+      SWEET_BERRY_BUSH: [10, 2]
+      CAVE_VINES: [8, 2]
+      CAVE_VINES_PLANT: [8, 2]
+      TORCHFLOWER_CROP: [40, 8]
+      PITCHER_CROP: [40, 8]
+    breed:
+      COW: [20, 4]
+      SHEEP: [20, 4]
+      PIG: [20, 4]
+      CHICKEN: [20, 4]
+      RABBIT: [20, 4]
+      HORSE: [40, 8]
+      DONKEY: [40, 8]
+      LLAMA: [30, 6]
+      GOAT: [30, 6]
+      CAT: [30, 6]
+      WOLF: [30, 6]
+      FOX: [30, 6]
+      BEE: [30, 6]
+      AXOLOTL: [40, 8]
+      FROG: [40, 8]
+      ARMADILLO: [40, 8]
+      TURTLE: [50, 10]
+      PANDA: [50, 10]
+      CAMEL: [60, 12]
+      SNIFFER: [100, 20]
+      HOGLIN: [40, 8]
+      STRIDER: [30, 6]
+
+  hunter:
+    name: "Охотник"
+    color: "#e0524d"
+    icon: IRON_SWORD
+    description: ["Убивайте монстров.", "Мобы из спавнеров и детёныши не в счёт"]
+    kill:
+      ZOMBIE: [30, 6]
+      ZOMBIE_VILLAGER: [30, 6]
+      HUSK: [30, 6]
+      DROWNED: [32, 6]
+      SKELETON: [30, 6]
+      STRAY: [32, 6]
+      BOGGED: [35, 7]
+      CREEPER: [40, 8]
+      SPIDER: [25, 5]
+      CAVE_SPIDER: [30, 6]
+      ENDERMAN: [80, 14]
+      WITCH: [100, 18]
+      SLIME: [20, 4]
+      MAGMA_CUBE: [30, 6]
+      BLAZE: [90, 16]
+      GHAST: [150, 25]
+      WITHER_SKELETON: [200, 35]
+      PIGLIN: [40, 8]
+      ZOMBIFIED_PIGLIN: [40, 8]
+      PIGLIN_BRUTE: [250, 40]
+      HOGLIN: [70, 12]
+      ZOGLIN: [100, 18]
+      PHANTOM: [45, 9]
+      GUARDIAN: [60, 10]
+      ELDER_GUARDIAN: [3000, 300]
+      SHULKER: [150, 25]
+      VINDICATOR: [100, 18]
+      EVOKER: [200, 35]
+      PILLAGER: [60, 10]
+      RAVAGER: [500, 60]
+      VEX: [20, 4]
+      SILVERFISH: [10, 2]
+      ENDERMITE: [15, 3]
+      BREEZE: [100, 18]
+      CREAKING: [120, 20]
+      WARDEN: [20000, 1500]
+      WITHER: [15000, 800]
+      ENDER_DRAGON: [25000, 1000]
+      MONSTER: [20, 4]
+
+  fisher:
+    name: "Рыбак"
+    color: "#4db8ff"
+    icon: FISHING_ROD
+    description: ["Рыба, сокровища и даже мусор", "приносят монеты"]
+    fish:
+      COD: [30, 6]
+      SALMON: [40, 8]
+      PUFFERFISH: [60, 10]
+      TROPICAL_FISH: [80, 14]
+      ENCHANTED_BOOK: [300, 40]
+      NAUTILUS_SHELL: [400, 50]
+      NAME_TAG: [300, 40]
+      SADDLE: [300, 40]
+      BOW: [100, 15]
+      FISHING_ROD: [100, 15]
+      DEFAULT: [8, 2]
+
+  digger:
+    name: "Землекоп"
+    color: "#b08968"
+    icon: IRON_SHOVEL
+    description: ["Земля, песок и глина:", "лёгкая работа для начала"]
+    break:
+      DIRT: [2, 1]
+      GRASS_BLOCK: [2, 1]
+      COARSE_DIRT: [3, 1]
+      PODZOL: [4, 1]
+      MYCELIUM: [5, 1]
+      ROOTED_DIRT: [4, 1]
+      MUD: [3, 1]
+      SAND: [4, 1]
+      RED_SAND: [5, 1]
+      GRAVEL: [4, 1]
+      CLAY: [10, 2]
+      SOUL_SAND: [6, 1.5]
+      SOUL_SOIL: [6, 1.5]
+      SNOW_BLOCK: [3, 1]
+
+  explorer:
+    name: "Путешественник"
+    color: "#c9a7eb"
+    icon: COMPASS
+    description: ["Деньги за каждый НОВЫЙ биом", "(один раз для каждого)"]
+    explore:
+      DEFAULT: [3000, 300]
+      MUSHROOM_FIELDS: [8000, 700]
+      DEEP_DARK: [10000, 900]
+      PALE_GARDEN: [6000, 600]
+      CHERRY_GROVE: [5000, 500]
+      ICE_SPIKES: [5000, 500]
+      MANGROVE_SWAMP: [5000, 500]
+      LUSH_CAVES: [5000, 500]
+      DRIPSTONE_CAVES: [4000, 400]
+      BADLANDS: [4000, 400]
+      ERODED_BADLANDS: [4000, 400]
+      WOODED_BADLANDS: [4000, 400]
+      BAMBOO_JUNGLE: [4000, 400]
+      SOUL_SAND_VALLEY: [4000, 400]
+      BASALT_DELTAS: [4000, 400]
+      WARPED_FOREST: [4000, 400]
+      CRIMSON_FOREST: [4000, 400]
+      THE_END: [5000, 500]
+      END_HIGHLANDS: [5000, 500]

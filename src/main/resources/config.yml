@@ -1,0 +1,42 @@
+# ===== VanilikaJobs =====
+# Доходы и цели каждой работы: jobs.yml. После правок: /jobs reload
+
+max-jobs: 2                    # сколько работ сразу. Донат-слоты: право vanilikajobs.slots.3, .4 ... .10
+leave-cooldown-minutes: 30     # через сколько можно вернуться на оставленную работу
+
+money-multiplier: 1.0          # общий множитель всех денег (баланс экономики)
+xp-multiplier: 1.0             # общий множитель опыта работ
+income-per-level: 0.02         # +2% к деньгам за каждый уровень работы
+
+levels:
+  max: 50
+  xp-base: 100                 # опыт до следующего уровня = base + growth * уровень^power
+  xp-growth: 40
+  xp-power: 1.5
+
+prestige:
+  max: 5                       # сколько раз можно сбросить работу на 50 уровне
+  bonus: 0.10                  # +10% к деньгам этой работы навсегда за каждый престиж
+  reward-money: 200000         # награда: сумма × номер престижа
+
+level-rewards:
+  money-per-level: 2000        # на каждом 5-м уровне: уровень × эта сумма
+  broadcast-levels: [25, 50]   # о каких уровнях сообщать всему серверу
+  commands:                    # команды на уровнях (%player% - ник)
+    10: ["crates give %player% resursik 1"]
+    25: ["crates give %player% ogonechek 1"]
+    50: ["crates give %player% enderchik 1"]
+  texts:                       # подпись этих наград в меню
+    10: "Кейс «Ресурсик»"
+    25: "Кейс «Огонёчек»"
+    50: "Кейс «Эндерчик»"
+
+daily-goal:
+  enabled: true
+  earn: 30000                  # заработать за день на всех работах
+  bonus-money: 10000
+
+afk-seconds: 120               # убийства и рыбалка не оплачиваются, если игрок стоит на месте
+actionbar: true                # показывать заработок над хотбаром
+remind-no-job: true            # напомнить игроку без работы выбрать её
+timezone: "Europe/Moscow"

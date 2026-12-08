@@ -1,0 +1,19 @@
+name: VanilikaJobs
+version: '1.0.0'
+main: ru.vanilika.jobs.VanilikaJobs
+api-version: '1.21'
+description: Работы Vanilika - уровни, престиж, топы и бусты
+depend: [Vault]
+softdepend: [VanilikaCrates]
+commands:
+  jobs:
+    description: Работы Vanilika
+    usage: /jobs [join|leave|top]
+    aliases: [job, vjobs]
+permissions:
+  vanilikajobs.use:
+    description: Работать
+    default: true
+  vanilikajobs.admin:
+    description: Бусты, перезагрузка, смена уровней
+    default: op
